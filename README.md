@@ -99,6 +99,4 @@ I'm currently studying Systems Engineering. In my free time, I enjoy playing Fal
 
 ## 💬 **¡Conectemos!**
 
-Si quieres colaborar o hablar sobre tecnología, no dudes en contactarme. Siempre estoy abierto a aprender y compartir conocimientos.
-
 Email: brayronleivas@gmail.com
