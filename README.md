@@ -92,7 +92,7 @@ I'm currently studying Systems Engineering. In my free time, I enjoy playing Fal
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=brayronleiva&show_icons=true&theme=radical" alt="Estadísticas de GitHub de Brayron" width="60%">
   <br><br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=brayronleiva&theme=radical" alt="Racha de GitHub" width="60%">
+
 </div>
 
 ---
